@@ -8,6 +8,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Ramadan Mobarok</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#071c18;--panel:#102923;--panel2:#15362d;--gold:#d9b66b;--gold2:#f2d99b;--muted:#a9beb4;--white:#f6f4eb;--line:rgba(217,182,107,.18);--green:#8cc7a6}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1d4939 0,transparent 42%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;min-height:100vh}
@@ -23,77 +24,98 @@
 .toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);background:#f0d89a;color:#14261e;padding:10px 15px;border-radius:20px;font-size:12px;display:none;z-index:20;white-space:nowrap}
 @media(min-width:520px){body{padding:20px 0}.app{border:1px solid #ffffff0c;border-radius:28px}}
 .sheet{max-height:88vh;overflow-y:auto}.sheet label{font-size:12px;color:var(--muted)}.sheet select{width:100%;background:#071c18;color:white;border:1px solid var(--line);border-radius:11px;padding:12px;margin:6px 0 12px;font:inherit}.toast{white-space:normal;max-width:90vw;text-align:center}
+
+:root{--bg:#02150c;--panel:#0a2a19;--panel2:#0f3a22;--gold:#f2c14e;--gold2:#f6d77e;--muted:#a9c7b4;--line:rgba(242,193,78,.35);--white:#fbf7e9}
+body{font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;background:radial-gradient(ellipse at 50% 0,#0f5530 0,transparent 50%),radial-gradient(ellipse at 50% 100%,#0b3b22,transparent 45%),#02150c}
+.app{position:relative;padding:14px 14px 30px;overflow:hidden}.nav{display:none}
+.gc,.tile,.prayer,.feature,.sc{background:linear-gradient(160deg,rgba(20,82,45,.6),rgba(3,30,17,.88));border:1.5px solid rgba(242,193,78,.5);border-radius:20px;box-shadow:0 0 14px rgba(242,193,78,.16),inset 0 0 16px rgba(242,193,78,.05)}
+.top{position:relative;margin-bottom:12px;gap:8px}.brand h1{font-size:19px;font-weight:700}.brand small{color:#d9e7dc;font-size:11.5px}.chk{font-style:normal;background:#2fbf6b;color:#fff;border-radius:50%;font-size:9px;padding:1px 3px}
+.logo{width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);font-size:30px;box-shadow:0 0 16px #f2c14e66;background:radial-gradient(#17502f,#06200f)}
+.cres{position:absolute;right:62px;top:2px;font-size:54px;color:var(--gold);text-shadow:0 0 18px #f2c14e;transform:rotate(-12deg)}
+.iconbtn{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--gold);background:radial-gradient(#17502f,#06200f);color:var(--gold);font-size:24px;box-shadow:0 0 14px #f2c14e55;position:relative;z-index:2}
+.ln{position:absolute;width:34px;height:76px;top:62px;z-index:3;filter:drop-shadow(0 0 8px #f2c14e)}.l1{left:-4px}.l2{right:-4px}
+.msq{position:absolute;right:0;bottom:0;width:62%;height:72%;fill:#010d06;opacity:.9}
+.hero{border:2px solid var(--gold);border-radius:30px;padding:22px 18px 16px;margin-top:8px;background:radial-gradient(ellipse at 85% 90%,#1f7a46 0,transparent 55%),linear-gradient(160deg,#0d3b22,#031a0d);box-shadow:0 0 0 4px #f2c14e1f,0 0 30px #f2c14e55}.hero:after{display:none}
+.hero>*{position:relative;z-index:1}.hero>.msq{position:absolute;z-index:0}
+.eyebrow{color:var(--gold2);font-size:14px;letter-spacing:.3px}.hero h2{font-size:31px;font-weight:700;margin:4px 0;color:#fff;text-shadow:0 0 12px #0008}.hero h2 span{color:var(--gold);text-shadow:0 0 14px #f2c14e}.hero p{font-size:15px;color:#f1ecd2}
+.herofoot{align-items:center;gap:12px;margin-top:14px;justify-content:flex-start}.daybox strong{font-size:40px;line-height:1;color:var(--gold);text-shadow:0 0 12px #f2c14e88}.daybox span{font-size:12px;color:#e8edd8;display:block;max-width:120px}.vl{width:1px;align-self:stretch;background:#f2c14e88}.date{display:flex;gap:9px;align-items:center;text-align:left;font-size:13px;color:#fff}.date .ico{font-size:25px}
+.sectionhead{margin:16px 2px 10px}.sectionhead h3{font-size:20px;font-weight:700;color:#fff;display:flex;align-items:center;gap:9px}.sectionhead h3 i{font-style:normal;color:var(--gold);font-size:25px}.sectionhead span{color:var(--gold);font-size:12.5px}
+.pill{border:1.5px solid var(--gold);background:linear-gradient(#124a2a,#06200f);color:#fff;border-radius:22px;padding:8px 12px;font:inherit;font-size:12.5px}
+.next{display:flex;align-items:center;gap:12px;padding:12px 16px;border:2px solid var(--gold);border-radius:24px;box-shadow:0 0 22px #f2c14e66,inset 0 0 22px #f2c14e22}.mic{width:62px;height:62px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-size:32px;background:radial-gradient(#1b6a3c,#06200f);flex:none}
+.nt b{display:block;font-size:24px;font-weight:700;color:var(--gold)}.nt small,.cd small{color:#e5ecd9;font-size:12.5px}.cd{margin-left:auto;text-align:center}.cd b{font-size:21px;color:var(--gold);white-space:nowrap}.cd small{display:block}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:10px}.g3 .prayer{padding:11px 4px 9px;text-align:center}.g3 .prayer .e{display:block;font-size:22px;margin-bottom:3px}.g3 .prayer span.n{font-size:13px;color:#fff;font-weight:600}.g3 .prayer b{margin-top:2px;font-size:15px;color:var(--gold2)}
+.prayers{grid-template-columns:repeat(3,1fr);gap:9px}.prayers .prayer{padding:14px 4px}.prayers .hl{border-color:var(--gold);box-shadow:0 0 20px #f2c14e88;background:linear-gradient(160deg,#4a3a0a,#1c1604);display:grid;place-items:center}.prayers .hl b{font-size:18px;color:var(--gold)}
+.quote{display:flex;gap:10px;align-items:center;padding:14px 16px;margin-top:10px;font-size:14px;line-height:1.5;color:#f6f2dc;border-color:var(--gold)}.quote q{quotes:none}.quote .q{font-size:34px;color:var(--gold);line-height:.6}.quote .pr{font-size:38px;opacity:.7}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sc{display:flex;gap:9px;align-items:center;padding:10px}.sc .ci{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-size:24px;flex:none;background:radial-gradient(#1b6a3c,#06200f)}.sc b{font-size:14.5px;display:block;color:#fff}.sc small{font-size:11px;color:var(--muted);line-height:1.3;display:block}
+.feature{padding:9px 14px;margin-bottom:7px;border-radius:30px}.feature .symbol{font-size:26px;width:44px}.feature b{font-size:16px;color:#fff}.feature small{font-size:11.5px}
+.feature input{appearance:none;-webkit-appearance:none;width:27px;height:27px;border-radius:8px;background:#f3f1e8;margin-left:auto;flex:none;position:relative}.feature input:checked{background:var(--gold)}.feature input:checked:after{content:'✓';position:absolute;inset:0;display:grid;place-items:center;color:#14261e;font-weight:700}
+.progress i{background:linear-gradient(90deg,#2fbf6b,var(--gold))}
+.foot{text-align:center;margin-top:18px;position:relative}.foot svg{width:150px;height:60px;fill:#e3ad3d;filter:drop-shadow(0 0 8px #f2c14e)}.foot p{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:13px;margin:6px 0 0}.foot p:before,.foot p:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.foot p:after{transform:scaleX(-1)}
+.sheet{background:#0a2a19;border-color:var(--gold)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="ms" viewBox="0 0 200 80"><rect y="72" width="200" height="8"/><rect x="62" y="50" width="76" height="24"/><path d="M66 50a34 30 0 0 1 68 0z"/><rect x="99" y="10" width="2" height="12"/><path d="M14 74V34l6-14 6 14v40zM174 74V34l6-14 6 14v40z"/><path d="M40 74V58a12 12 0 0 1 24 0v16zM136 74V58a12 12 0 0 1 24 0v16z"/></symbol>
+<symbol id="ln" viewBox="0 0 40 90"><path d="M20 0v14" stroke="#c9972f" stroke-width="2" fill="none"/><path d="M12 22l8-8 8 8z" fill="#e8b84a"/><rect x="10" y="22" width="20" height="4" fill="#c9972f"/><path d="M11 26h18l3 28-6 8H14l-6-8z" fill="#f6c453" fill-opacity=".85"/><path d="M14 62h12l-3 14h-6z" fill="#c9972f"/><circle cx="20" cy="42" r="6" fill="#fff3b0"/></symbol></defs></svg>
 <main class="app">
 <header class="top">
- <div class="brand"><div class="logo">☾</div><div><h1>Ramadan Mobarok</h1><small>আপনার ইবাদতের প্রতিদিনের সঙ্গী</small></div></div>
+ <svg class="ln l1"><use href="#ln"/></svg><svg class="ln l2"><use href="#ln"/></svg>
+ <div class="brand"><div class="logo">☾</div><div><h1>Ramadan Mobarok</h1><small>ইবাদতের মাধ্যমে জীবনের শান্তি <i class="chk">✓</i></small></div></div>
+ <div class="cres">☾</div>
  <button class="iconbtn" onclick="openModal('settings')" aria-label="সেটিংস">⚙</button>
 </header>
-
 <section class="hero">
- <div class="eyebrow">رمضان كريم • RAMADAN KAREEM</div>
- <h2>রমাদান মোবারক 🌙</h2>
- <p>নিয়ত হোক সুন্দর, প্রতিটি দিন কাটুক ইবাদতে।</p>
- <div class="herofoot">
-  <div class="daybox"><strong id="ramadanDay">--</strong><span id="ramLabel">রমাদানের দিন</span></div>
-  <div class="date"><div id="gregDate">তারিখ লোড হচ্ছে…</div><div id="hijriDate">হিজরি তারিখ নিজে যাচাই করুন</div></div>
- </div>
+ <svg class="msq"><use href="#ms"/></svg>
+ <div class="eyebrow">পবিত্র মাস • RAMADAN KAREEM</div>
+ <h2>রমাদান মোবারক <span>☾</span></h2>
+ <p>নিয়ত থেকে শুরু, প্রতিটি দিন হোক বরকতময়</p>
+ <div class="herofoot"><div class="daybox"><strong id="ramadanDay">--</strong><span id="ramLabel">রমাদানের দিন</span></div><div class="vl"></div>
+ <div class="date"><span class="ico">🗓️</span><div><div id="gregDate"></div><div id="hijriDate"></div></div></div></div>
 </section>
-
-<div class="sectionhead"><h3>আজকের সময়সূচি</h3><button class="location-btn" onclick="getPrayerTimes()">📍 লোকেশন চালু করুন</button></div>
-<section class="countdown">
- <div><b id="nextLabel">পরবর্তী ইফতার</b><small id="countdownText">লোকেশন চালু করলে সময় দেখাবে</small></div>
- <div style="text-align:right"><b id="iftarDisplay">--:--</b><small>ইফতার</small></div>
-</section>
-<div class="sun-times">
- <div class="prayer"><span>সেহরির শেষ (ফজর)</span><b id="sehriDisplay">--:--</b></div>
- <div class="prayer"><span>সূর্যোদয়</span><b id="sunriseDisplay">--:--</b></div>
- <div class="prayer"><span>সূর্যাস্ত</span><b id="sunsetDisplay">--:--</b></div>
- <div class="prayer"><span>ইফতার (মাগরিব)</span><b id="iftarDisplay2">--:--</b></div>
+<div class="sectionhead"><h3><i>🕌</i>আজকের সময়সূচি</h3><button class="pill" onclick="getPrayerTimes()">📍 লোকেশন চালু করুন ⌄</button></div>
+<section class="next gc"><div class="mic">🕌</div><div class="nt"><b id="nextLabel">পরবর্তী ইফতার</b><small>লোকাল সময় অনুযায়ী</small></div><div class="cd"><b id="countdownText">--:--:--</b><small>অবশিষ্ট</small></div></section>
+<span hidden id="iftarDisplay">--:--</span><span hidden id="iftarDisplay2">--:--</span><span hidden id="sunsetDisplay">--:--</span>
+<div class="g3">
+ <div class="prayer"><span class="e">🗓️</span><span class="n">সেহরির শেষ সময়</span><b id="sehriDisplay">--:--</b></div>
+ <div class="prayer"><span class="e">🌅</span><span class="n">সূর্যোদয়</span><b id="sunriseDisplay">--:--</b></div>
+ <div class="prayer"><span class="e">🌄</span><span class="n">ফজরের নামাজ</span><b id="t_fajr">--:--</b></div>
+ <div class="prayer"><span class="e">☀️</span><span class="n">যোহর</span><b id="t_dhuhr">--:--</b></div>
+ <div class="prayer"><span class="e">🕌</span><span class="n">আসরের নামাজ</span><b id="t_asr">--:--</b></div>
+ <div class="prayer"><span class="e">🌇</span><span class="n">মাগরিব</span><b id="t_maghrib">--:--</b></div>
 </div>
-<p class="location-status" id="locationStatus">লোকেশন চালু করলে আপনার বর্তমান অবস্থানের স্থানাঙ্ক অনুযায়ী নামাজ, সেহরি ও ইফতারের সময় হিসাব করা হবে।</p>
-<div class="sectionhead"><h3>নামাজের সময়</h3><span>সময়গুলো স্থানীয়ভাবে বসান</span></div>
-<section class="prayers">
- <div class="prayer"><span>ফজর</span><b id="fajr">--:--</b></div>
- <div class="prayer"><span>যোহর</span><b id="dhuhr">--:--</b></div>
- <div class="prayer"><span>আসর</span><b id="asr">--:--</b></div>
- <div class="prayer"><span>মাগরিব</span><b id="maghrib">--:--</b></div>
- <div class="prayer"><span>এশা</span><b id="isha">--:--</b></div>
- <div class="prayer"><span>তারাবিহ</span><b>এশার পর</b></div>
+<p class="location-status" id="locationStatus">“লোকেশন চালু করুন” চাপলে আপনার অবস্থান অনুযায়ী সময় আসবে।</p>
+<div class="quote gc"><span class="q">❝</span><div>নিয়মিত দোয়া করুন, আল্লাহ তাআলা আপনার সকল ইচ্ছা পূরণ করুন এবং রমাদানের পূর্ণ নেকি দান করুন।</div><span class="pr">🤲</span></div>
+<div class="sectionhead"><h3><i>✨</i>নামাজের সময়</h3><span>সহজভাবে মুসলিমদের জন্য »</span></div>
+<section class="prayers g3" style="margin-top:0">
+ <div class="prayer"><span class="e">🕌</span><span class="n">ফজর</span><b id="fajr">--:--</b></div>
+ <div class="prayer"><span class="e">🕌</span><span class="n">যোহর</span><b id="dhuhr">--:--</b></div>
+ <div class="prayer"><span class="e">🕌</span><span class="n">আসর</span><b id="asr">--:--</b></div>
+ <div class="prayer"><span class="e">🌇</span><span class="n">মাগরিব</span><b id="maghrib">--:--</b></div>
+ <div class="prayer"><span class="e">🌙</span><span class="n">এশা</span><b id="isha">--:--</b></div>
+ <div class="prayer hl"><div><span class="e" style="text-align:center">🌙</span><b>এশার পর</b></div></div>
 </section>
-
-<div class="sectionhead"><h3>ইবাদতের শর্টকাট</h3><span>প্রতিদিন একটু একটু করে</span></div>
-<section class="grid">
- <div class="tile" onclick="openModal('quran')"><div class="symbol">📖</div><strong>আল-কুরআন</strong><small>তিলাওয়াতের লক্ষ্য রাখুন</small></div>
- <div class="tile" onclick="openModal('dua')"><div class="symbol">🤲</div><strong>দোয়া ও যিকির</strong><small>প্রতিদিনের মাসনুন দোয়া</small></div>
- <div class="tile" onclick="openModal('tasbih')"><div class="symbol">📿</div><strong>ডিজিটাল তাসবিহ</strong><small>যিকির গণনা করুন</small></div>
- <div class="tile" onclick="openModal('qibla')"><div class="symbol">🧭</div><strong>কিবলা</strong><small>কিবলার দিক দেখুন</small></div>
- <div class="tile" onclick="toggleNotif()"><div class="symbol">🔔</div><strong>নোটিফিকেশন</strong><small id="notifSub">বন্ধ আছে</small></div>
- <div class="tile" onclick="openModal('calendar')"><div class="symbol">🗓️</div><strong>রমাদান ক্যালেন্ডার</strong><small>৩০ দিনের পরিকল্পনা</small></div>
+<div class="sectionhead"><h3><i>💎</i>ইবাদতের শর্টকাট</h3><span>প্রতিদিন একটু একটু করে ›</span></div>
+<section class="sg">
+ <div class="sc" onclick="openModal('quran')"><span class="ci">📖</span><div><b>আল-কুরআন</b><small>কুরআনের সাথে থাকুন</small></div></div>
+ <div class="sc" onclick="openModal('dua')"><span class="ci">🤲</span><div><b>দোয়া ও যিকির</b><small>প্রতিদিনের আমল জানুন</small></div></div>
+ <div class="sc" onclick="openModal('tasbih')"><span class="ci">📿</span><div><b>ডিজিটাল তাসবিহ</b><small>যিকির গণনা করুন</small></div></div>
+ <div class="sc" onclick="openModal('qibla')"><span class="ci">🧭</span><div><b>কিবলা</b><small>কিবলার দিক দেখুন</small></div></div>
+ <div class="sc" onclick="toggleNotif()"><span class="ci">🔔</span><div><b>নোটিফিকেশন</b><small id="notifSub">বন্ধ আছে</small></div></div>
+ <div class="sc" onclick="openModal('calendar')"><span class="ci">🗓️</span><div><b>রমাদান ক্যালেন্ডার</b><small>৩০ দিনের পূর্ণ সূচি</small></div></div>
 </section>
-
-<div class="sectionhead"><h3>আজকের আমল</h3><span id="amalCount">০ / ৫ সম্পন্ন</span></div>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">🕌</div><div><b>পাঁচ ওয়াক্ত নামাজ</b><small>সময়মতো আদায় করার চেষ্টা</small></div><input type="checkbox" aria-label="নামাজ সম্পন্ন"></section>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">📖</div><div><b>কুরআন তিলাওয়াত</b><small>আজকের নির্ধারিত অংশ পড়ুন</small></div><input type="checkbox" aria-label="কুরআন সম্পন্ন"></section>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">🤲</div><div><b>সকাল-সন্ধ্যার যিকির</b><small>মাসনুন যিকির আদায় করুন</small></div><input type="checkbox" aria-label="যিকির সম্পন্ন"></section>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">💚</div><div><b>সদকা / ভালো কাজ</b><small>সামর্থ্য অনুযায়ী দান বা সাহায্য</small></div><input type="checkbox" aria-label="সদকা সম্পন্ন"></section>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">🌙</div><div><b>তারাবিহ ও বিতর</b><small>রাতের ইবাদত</small></div><input type="checkbox" aria-label="তারাবিহ সম্পন্ন"></section>
+<div class="sectionhead"><h3><i>👥</i>আজকের আমল</h3><span id="amalCount">০ / ৫ সম্পন্ন</span></div>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">🕋</div><div><b>পাঁচ ওয়াক্ত নামাজ</b><small>সময়মতো নামাজ আদায়ের চেষ্টা করুন</small></div><input type="checkbox" aria-label="নামাজ সম্পন্ন"></section>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">📖</div><div><b>কুরআন তিলাওয়াত</b><small>অন্তত কিছু অংশ তিলাওয়াত করুন</small></div><input type="checkbox" aria-label="কুরআন সম্পন্ন"></section>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">🤲</div><div><b>সকাল-সন্ধ্যার যিকির</b><small>সকাল ও সন্ধ্যার যিকির করুন</small></div><input type="checkbox" aria-label="যিকির সম্পন্ন"></section>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">💛</div><div><b>সৎকর্ম / ভালো কাজ</b><small>মানবিক কাজ করুন, সাহায্য করুন</small></div><input type="checkbox" aria-label="সৎকর্ম সম্পন্ন"></section>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">🌙</div><div><b>তারাবিহ ও বিতর</b><small>তারাবিহ নামাজ পড়ুন</small></div><input type="checkbox" aria-label="তারাবিহ সম্পন্ন"></section>
 <div class="progress"><i id="progressBar"></i></div>
-<p style="text-align:center;color:var(--muted);font-size:11px;margin-top:22px">আল্লাহ আমাদের রমাদান কবুল করুন। আমিন।</p>
+<div class="foot"><svg><use href="#ms"/></svg><p>আল্লাহ আমাদের সকল আমল কবুল করুন। আমিন।</p></div>
 </main>
-
-<nav class="nav">
- <button class="active" onclick="navTo('home',this)"><span>⌂</span>হোম</button>
- <button onclick="openModal('quran')"><span>📖</span>কুরআন</button>
- <button onclick="openModal('dua')"><span>🤲</span>দোয়া</button>
- <button onclick="openModal('tasbih')"><span>📿</span>তাসবিহ</button>
- <button onclick="openModal('settings')"><span>⚙</span>সেটিংস</button>
-</nav>
-
-<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="sheet"><div style="display:flex;justify-content:space-between;align-items:center"><h3 id="modalTitle">তথ্য</h3><button class="iconbtn" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="sheet"><div style="display:flex;justify-content:space-between;align-items:center"><h3 id="modalTitle">তথ্য</h3><button class="iconbtn" style="width:40px;height:40px;font-size:16px" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
 <div class="toast" id="toast"></div>
+
 <script>
 const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const $=id=>document.getElementById(id);
@@ -119,7 +141,7 @@ function renderHero(){
   $('hijriDate').textContent=bn(h.d)+' '+HM[h.m-1]+' '+bn(h.y)+' হিজরি';
   if(h.m===9){$('ramadanDay').textContent=bn(h.d);$('ramLabel').textContent='রমাদানের দিন'}
   else{let n=0;for(let i=1;i<=400;i++){if(hijriAt(new Date(Date.now()+i*864e5)).m===9){n=i;break}}
-   $('ramadanDay').textContent=n?bn(n):'--';$('ramLabel').textContent='দিন পর রমাদান (আনুমানিক)'}
+   $('ramadanDay').textContent=n?bn(n):'--';$('ramLabel').textContent='দিন বাকি রয়েছে (আনুমানিক)'}
  }catch(e){$('hijriDate').textContent='হিজরি তারিখ পাওয়া যায়নি'}}
 function showToast(t){const x=$('toast');x.textContent=t;x.style.display='block';clearTimeout(showToast.t);showToast.t=setTimeout(()=>x.style.display='none',2600)}
 function paintTasks(){const all=[...document.querySelectorAll('.feature input')],n=all.filter(x=>x.checked).length;$('amalCount').textContent=bn(n)+' / ৫ সম্পন্ন';$('progressBar').style.width=(n/5*100)+'%'}
@@ -145,13 +167,14 @@ function parseT(s,add){const m=(s||'').match(/(\d{1,2}):(\d{2})/);if(!m)return n
 function beep(){try{const c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator();o.connect(c.destination);o.frequency.value=660;o.start();setTimeout(()=>{o.stop();c.close()},700)}catch(e){}}
 function notify(msg){showToast(msg);try{navigator.vibrate&&navigator.vibrate([300,150,300])}catch(e){}beep();try{if(window.Notification&&Notification.permission==='granted'){if(navigator.serviceWorker)navigator.serviceWorker.ready.then(r=>r.showNotification('Ramadan Mobarok',{body:msg,icon:'icon-192.png'}));else new Notification('Ramadan Mobarok',{body:msg})}}catch(e){}}
 function tick(){
+ ['fajr','dhuhr','asr','maghrib'].forEach(k=>{$('t_'+k).textContent=$(k).textContent});
  if(lastDay!==todayKey()){lastDay=todayKey();loadTasks();renderHero()}
  const fs=$('sehriDisplay').textContent,is=$('iftarDisplay').textContent,f=parseT(fs),i=parseT(is);
- if(!f||!i){$('countdownText').textContent='লোকেশন চালু করলে সময় দেখাবে';return}
+ if(!f||!i){$('countdownText').textContent='--:--:--';return}
  const now=new Date();let label,t;
  if(now<f){label='সেহরির শেষ সময়';t=f}else if(now<i){label='পরবর্তী ইফতার';t=i}else{label='আগামী সেহরির শেষ';t=parseT(fs,1)}
  const d=Math.max(0,t-now),h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
- $('nextLabel').textContent=label;$('countdownText').textContent=bn(p2(h))+':'+bn(p2(m))+':'+bn(p2(s))+' বাকি';
+ $('nextLabel').textContent=label;$('countdownText').textContent=bn(p2(h))+':'+bn(p2(m))+':'+bn(p2(s));
  if(L.get('rm_notif',false))[[f,'সেহরির সময় শেষ'],[i,'ইফতারের সময় হয়েছে']].forEach(([t0,msg])=>{const x=now-t0,k=todayKey()+msg;if(x>=0&&x<60000&&!fired[k]){fired[k]=1;notify(msg)}})}
 function paintNotif(){$('notifSub').textContent=L.get('rm_notif',false)?'চালু (অ্যাপ খোলা থাকলে)':'বন্ধ আছে'}
 async function toggleNotif(){const on=!L.get('rm_notif',false);if(on&&window.Notification&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}L.set('rm_notif',on);paintNotif();showToast(on?'সেহরি ও ইফতারের সময় জানানো হবে':'নোটিফিকেশন বন্ধ')}
