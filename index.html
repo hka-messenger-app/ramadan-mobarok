@@ -97,6 +97,8 @@ body{font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;backgr
 </section>
 <div class="sectionhead"><h3><i>💎</i>ইবাদতের শর্টকাট</h3><span>প্রতিদিন একটু একটু করে ›</span></div>
 <section class="sg">
+ <div class="sc" onclick="openBukhari('bukhari')"><span class="ci">📚</span><div><b>সহিহ বুখারী</b><small>আরবি ও বাংলা অনুবাদ</small></div></div>
+ <div class="sc" onclick="openBukhari('muslim')"><span class="ci">📘</span><div><b>সহিহ মুসলিম</b><small>আরবি ও বাংলা অনুবাদ</small></div></div>
  <div class="sc" onclick="openModal('quran')"><span class="ci">📖</span><div><b>আল-কুরআন</b><small>কুরআনের সাথে থাকুন</small></div></div>
  <div class="sc" onclick="openModal('dua')"><span class="ci">🤲</span><div><b>দোয়া ও যিকির</b><small>প্রতিদিনের আমল জানুন</small></div></div>
  <div class="sc" onclick="openModal('tasbih')"><span class="ci">📿</span><div><b>ডিজিটাল তাসবিহ</b><small>যিকির গণনা করুন</small></div></div>
@@ -109,7 +111,7 @@ body{font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;backgr
 <section class="feature" onclick="toggleTask(this)"><div class="symbol">📖</div><div><b>কুরআন তিলাওয়াত</b><small>অন্তত কিছু অংশ তিলাওয়াত করুন</small></div><input type="checkbox" aria-label="কুরআন সম্পন্ন"></section>
 <section class="feature" onclick="toggleTask(this)"><div class="symbol">🤲</div><div><b>সকাল-সন্ধ্যার যিকির</b><small>সকাল ও সন্ধ্যার যিকির করুন</small></div><input type="checkbox" aria-label="যিকির সম্পন্ন"></section>
 <section class="feature" onclick="toggleTask(this)"><div class="symbol">💛</div><div><b>সৎকর্ম / ভালো কাজ</b><small>মানবিক কাজ করুন, সাহায্য করুন</small></div><input type="checkbox" aria-label="সৎকর্ম সম্পন্ন"></section>
-<section class="feature" onclick="toggleTask(this)"><div class="symbol">🌙</div><div><b>তারাবিহ ও বিতর</b><small>তারাবিহ নামাজ পড়ুন</small></div><input type="checkbox" aria-label="তারাবিহ সম্পন্ন"></section>
+<section class="feature" onclick="toggleTask(this)"><div class="symbol">🌙</div><div><b>ক্বিয়ামুল লাইল (তারাবিহ) ও বিতর</b><small>রাতের নামাজ ও বিতর পড়ুন</small></div><input type="checkbox" aria-label="তারাবিহ সম্পন্ন"></section>
 <div class="progress"><i id="progressBar"></i></div>
 <div class="foot"><svg><use href="#ms"/></svg><p>আল্লাহ আমাদের সকল আমল কবুল করুন। আমিন।</p></div>
 </main>
@@ -127,10 +129,10 @@ const DHIKR=['সুবহানাল্লাহ','আলহামদুলি
 const MN={1:'Karachi',2:'ISNA',3:'Muslim World League',4:'উম্মুল কুরা (মক্কা)',5:'Egyptian'};
 const TIPS=['নিয়ত • কুরআন','সদকা ও দান','ইস্তিগফার','আত্মীয়ের খোঁজ','যিকির ও দোয়া','তারাবিহ ও কিয়াম'];
 const DUAS=[
-['সেহরির নিয়ত','وَبِصَوْمِ غَدٍ نَّوَيْتُ مِنْ شَهْرِ رَمَضَانَ','আমি আগামীকাল রমাদান মাসের রোজা রাখার নিয়ত করলাম।'],
-['ইফতারের আগে','اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ','হে আল্লাহ, আপনার জন্য রোজা রেখেছি এবং আপনার রিযিক দিয়ে ইফতার করছি।'],
-['ইফতারের পরে','ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ','পিপাসা দূর হলো, শিরা-উপশিরা সিক্ত হলো এবং ইনশাআল্লাহ সওয়াব নির্ধারিত হলো।'],
-['লাইলাতুল কদরের দোয়া','اللَّهُمَّ إِنَّكَ عُفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي','হে আল্লাহ, আপনি ক্ষমাশীল, ক্ষমা করতে ভালোবাসেন; তাই আমাকে ক্ষমা করুন।'],
+['সেহরির নিয়ত','','নিয়ত অন্তরের কাজ। রোজার জন্য মনে সংকল্প করাই যথেষ্ট; মুখে পড়ার নির্দিষ্ট কোনো দোয়া সহিহ হাদিসে নেই।'],
+['ইফতারের পরে','ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ','পিপাসা দূর হলো, শিরা-উপশিরা সিক্ত হলো এবং ইনশাআল্লাহ সওয়াব নির্ধারিত হলো। (আবু দাউদ)'],
+['ইফতারের সময় (প্রচলিত)','اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ','হে আল্লাহ, আপনার জন্য রোজা রেখেছি এবং আপনার রিযিক দিয়ে ইফতার করছি। (এই বর্ণনার সনদ দুর্বল বলে অনেক মুহাদ্দিস মত দিয়েছেন)'],
+['লাইলাতুল কদরের দোয়া','اللَّهُمَّ إِنَّكَ عُفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي','হে আল্লাহ, আপনি ক্ষমাশীল, ক্ষমা করতে ভালোবাসেন; তাই আমাকে ক্ষমা করুন। (তিরমিযি)'],
 ['দুনিয়া ও আখিরাতের কল্যাণ','رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ','হে আমাদের রব, দুনিয়া ও আখিরাতে কল্যাণ দিন এবং জাহান্নামের আযাব থেকে রক্ষা করুন। (সূরা বাকারা ২:২০১)']];
 let tasbih=L.get('rm_tasbih',0),dhikr=L.get('rm_dhikr',0),lastDay=todayKey(),qHandler=null;const fired={};
 const hf=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',month:'numeric',year:'numeric'});
@@ -151,13 +153,13 @@ function cleanTime(t){return (t||'--:--').replace(/\s*\([^)]*\)/g,'').trim()}
 function applySettings(v){['Fajr','Dhuhr','Asr','Maghrib','Isha'].forEach(k=>{if(v[k])$(k.toLowerCase()).textContent=v[k]});if(v.Fajr)$('sehriDisplay').textContent=v.Fajr;if(v.Maghrib){$('iftarDisplay').textContent=v.Maghrib;$('iftarDisplay2').textContent=v.Maghrib}}
 function showTimes(v,sr,ss){applySettings(v);if(sr)$('sunriseDisplay').textContent=sr;if(ss)$('sunsetDisplay').textContent=ss;applySettings(L.get('rm_settings',{}));tick()}
 async function fetchTimes(lat,lon){
- const c=L.get('rm_calc',{method:1,school:1}),n=new Date(),date=p2(n.getDate())+'-'+p2(n.getMonth()+1)+'-'+n.getFullYear();
+ const c=L.get('rm_calc',{method:1,school:0}),n=new Date(),date=p2(n.getDate())+'-'+p2(n.getMonth()+1)+'-'+n.getFullYear();
  const r=await fetch(`https://api.aladhan.com/v1/timings/${date}?latitude=${lat}&longitude=${lon}&method=${c.method}&school=${c.school}`);
  if(!r.ok)throw new Error('x');const j=await r.json();if(j.code!==200)throw new Error('x');
  const t=j.data.timings,v={Fajr:cleanTime(t.Fajr),Dhuhr:cleanTime(t.Dhuhr),Asr:cleanTime(t.Asr),Maghrib:cleanTime(t.Maghrib),Isha:cleanTime(t.Isha)};
  showTimes(v,cleanTime(t.Sunrise),cleanTime(t.Sunset));
- L.set('rm_loc',{lat,lon});L.set('rm_location_times',{date:todayKey(),values:v,sunrise:cleanTime(t.Sunrise),sunset:cleanTime(t.Sunset),lat,lon});
- $('locationStatus').textContent='লোকেশন অনুযায়ী সময় দেখানো হচ্ছে। পদ্ধতি: '+(MN[c.method]||c.method)+', আসর: '+(c.school==1?'হানাফি':'শাফেয়ি')+'। সেহরির শেষ ফজরের শুরুতে, ইফতার মাগরিবের শুরুতে। স্থানীয় মসজিদ/ইসলামিক ফাউন্ডেশনের সময়ের সঙ্গে মিলিয়ে নিন।'}
+ L.set('rm_loc',{lat,lon});L.set('rm_location_times',{date:todayKey(),values:v,sunrise:cleanTime(t.Sunrise),sunset:cleanTime(t.Sunset),lat,lon,sc:c.school});
+ $('locationStatus').textContent='লোকেশন অনুযায়ী সময় দেখানো হচ্ছে। পদ্ধতি: '+(MN[c.method]||c.method)+', আসর: '+(c.school==1?'হানাফি (ছায়া ২ গুণ)':'ছায়া ১ গুণ')+'। সেহরির শেষ ফজরের শুরুতে, ইফতার মাগরিবের শুরুতে। স্থানীয় মসজিদ/ইসলামিক ফাউন্ডেশনের সময়ের সঙ্গে মিলিয়ে নিন।'}
 function getPrayerTimes(){
  const s=$('locationStatus');if(!navigator.geolocation){s.textContent='এই ব্রাউজারে লোকেশন সুবিধা নেই।';return}
  s.textContent='আপনার লোকেশন নেওয়া হচ্ছে…';
@@ -197,7 +199,7 @@ async function loadSurah(n){
 function toggleFast(i,el){const f=L.get('rm_fast',{});f[i]=!f[i];L.set('rm_fast',f);el.querySelector('i').textContent=f[i]?'✅ রোজা রেখেছি':'চাপ দিয়ে চিহ্নিত করুন'}
 function openModal(type){let title='',body='';
 document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',(b.getAttribute('onclick')||'').includes("'"+type+"'")));
-if(type==='settings'){const c=L.get('rm_calc',{method:1,school:1});title='অ্যাপ সেটিংস';body='<p>লোকেশন-ভিত্তিক সময় পেতে হোম স্ক্রিনের “লোকেশন চালু করুন” চাপুন। নিচে নামাজের সময় নিজে লিখলে সেটাই অগ্রাধিকার পাবে (খালি রাখলে স্বয়ংক্রিয় সময় চলবে)।</p><label>গণনা পদ্ধতি</label><select id="sMethod">'+Object.keys(MN).map(k=>'<option value="'+k+'"'+(k==c.method?' selected':'')+'>'+MN[k]+'</option>').join('')+'</select><label>আসরের মাযহাব</label><select id="sSchool"><option value="1"'+(c.school==1?' selected':'')+'>হানাফি</option><option value="0"'+(c.school==0?' selected':'')+'>শাফেয়ি/মালেকি/হাম্বলি</option></select><label>হিজরি তারিখ সমন্বয় (চাঁদ দেখা অনুযায়ী)</label><select id="sAdj"><option value="-1">১ দিন পিছিয়ে</option><option value="0">কোনো সমন্বয় নয়</option><option value="1">১ দিন এগিয়ে</option></select><div class="grid" style="margin-top:12px"><div><label>ফজর</label><input id="vFajr" type="time"></div><div><label>যোহর</label><input id="vDhuhr" type="time"></div><div><label>আসর</label><input id="vAsr" type="time"></div><div><label>মাগরিব</label><input id="vMaghrib" type="time"></div><div><label>এশা</label><input id="vIsha" type="time"></div></div><button class="primary" onclick="saveSettings()">সেভ করুন</button>'}
+if(type==='settings'){const c=L.get('rm_calc',{method:1,school:0});title='অ্যাপ সেটিংস';body='<p>লোকেশন-ভিত্তিক সময় পেতে হোম স্ক্রিনের “লোকেশন চালু করুন” চাপুন। নিচে নামাজের সময় নিজে লিখলে সেটাই অগ্রাধিকার পাবে (খালি রাখলে স্বয়ংক্রিয় সময় চলবে)।</p><label>গণনা পদ্ধতি</label><select id="sMethod">'+Object.keys(MN).map(k=>'<option value="'+k+'"'+(k==c.method?' selected':'')+'>'+MN[k]+'</option>').join('')+'</select><label>আসরের মাযহাব</label><select id="sSchool"><option value="1"'+(c.school==1?' selected':'')+'>হানাফি (ছায়া ২ গুণ)</option><option value="0"'+(c.school==0?' selected':'')+'>ছায়া ১ গুণ (আহলে হাদিস/জমহুর)</option></select><label>হিজরি তারিখ সমন্বয় (চাঁদ দেখা অনুযায়ী)</label><select id="sAdj"><option value="-1">১ দিন পিছিয়ে</option><option value="0">কোনো সমন্বয় নয়</option><option value="1">১ দিন এগিয়ে</option></select><div class="grid" style="margin-top:12px"><div><label>ফজর</label><input id="vFajr" type="time"></div><div><label>যোহর</label><input id="vDhuhr" type="time"></div><div><label>আসর</label><input id="vAsr" type="time"></div><div><label>মাগরিব</label><input id="vMaghrib" type="time"></div><div><label>এশা</label><input id="vIsha" type="time"></div></div><button class="primary" onclick="saveSettings()">সেভ করুন</button>'}
 if(type==='quran'){const q=L.get('rm_q',{}),pg=q.d===todayKey()?q.p:'';title='আল-কুরআন';body='<label>আজ পড়েছেন (পৃষ্ঠা)</label><input type="number" min="0" value="'+pg+'" placeholder="যেমন ৫" onchange="savePages(this.value)"><label>সূরা পড়ুন (আরবি + বাংলা অনুবাদ, ইন্টারনেট লাগবে)</label><select id="surahSel" onchange="loadSurah(this.value)"><option>লোড হচ্ছে…</option></select><div id="surahBox" style="margin-top:8px"></div><small style="color:var(--muted)">তিলাওয়াতের জন্য নির্ভরযোগ্য মুসহাফের সঙ্গেও মিলিয়ে নিন।</small>'}
 if(type==='dua'){title='দোয়া ও যিকির';body=DUAS.map(d=>'<p style="margin:14px 0 4px"><b>'+d[0]+'</b></p><p dir="rtl" style="font-size:23px;text-align:right;line-height:1.9;color:var(--white);margin:4px 0">'+d[1]+'</p><p style="margin:4px 0">অর্থ: '+d[2]+'</p>').join('')+'<small>দোয়ার সূত্র ও আমলের নিয়ম নির্ভরযোগ্য আলেম/হাদিসগ্রন্থ থেকে যাচাই করুন।</small>'}
 if(type==='tasbih'){title='ডিজিটাল তাসবিহ';body='<select onchange="dhikr=+this.value;L.set(\'rm_dhikr\',dhikr)">'+DHIKR.map((x,i)=>'<option value="'+i+'"'+(i===dhikr?' selected':'')+'>'+x+'</option>').join('')+'</select><div style="text-align:center;font-size:48px;color:var(--gold2);margin:14px" id="tasbihNum">'+bn(tasbih)+'</div><p style="text-align:center;margin:0 0 12px" id="tasbihCycle">৩৩ এর চক্র: '+bn(Math.floor(tasbih/33))+'</p><button class="primary" onclick="addTasbih()">+ গণনা করুন</button><button class="primary" style="margin-top:9px;background:#214538;color:white" onclick="tasbih=0;L.set(\'rm_tasbih\',0);$(\'tasbihNum\').textContent=\'০\';$(\'tasbihCycle\').textContent=\'৩৩ এর চক্র: ০\'">রিসেট</button>'}
@@ -214,8 +216,33 @@ function loadSettings(){const v=L.get('rm_settings',{});['Fajr','Dhuhr','Asr','M
 function navTo(w,el){closeModal();window.scrollTo({top:0,behavior:'smooth'})}
 renderHero();loadTasks();paintNotif();applySettings(L.get('rm_settings',{}));
 (function(){const c=L.get('rm_location_times',null),loc=L.get('rm_loc',null);
- if(c&&c.date===todayKey())showTimes(c.values,c.sunrise,c.sunset);
+ if(c&&c.date===todayKey()&&c.sc===L.get('rm_calc',{method:1,school:0}).school)showTimes(c.values,c.sunrise,c.sunset);
  else if(loc)fetchTimes(loc.lat,loc.lon).catch(()=>{$('locationStatus').textContent='সময় আনা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।'})})();
+const HB='https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/';let bkPage=0,bkData=[],bkC='bukhari';const BK={bukhari:['সহিহ বুখারী',97],muslim:['সহিহ মুসলিম',56]};
+async function fetchJ(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
+const tx=o=>o&&(o.hadiths?(o.hadiths[0]||{}).text:o.text);
+function bkCard(x){const w=document.createElement('div');w.style.cssText='border-bottom:1px solid var(--line);padding:10px 0';
+ const t=document.createElement('p');t.style.cssText='color:var(--gold2);margin:0 0 4px';t.textContent='হাদিস নং '+bn(x.n);w.appendChild(t);
+ if(x.a){const a=document.createElement('p');a.dir='rtl';a.style.cssText='font-size:21px;line-height:2;text-align:right;color:var(--white);margin:0';a.textContent=x.a;w.appendChild(a)}
+ if(x.b){const p=document.createElement('p');p.style.margin='6px 0 0';p.textContent=x.b;w.appendChild(p)}return w}
+function showMore(){const l=$('bkList');bkData.slice(bkPage*20,bkPage*20+20).forEach(x=>l.appendChild(bkCard(x)));bkPage++;if(bkPage*20>=bkData.length)$('bkMore').style.display='none'}
+async function loadBook(n){
+ const b=$('bkBox');if(!n){b.innerHTML='';return}L.set('rm_bk_'+bkC,n);b.textContent='লোড হচ্ছে…';
+ try{const[ar,bj]=await Promise.all([fetchJ(HB+'ara-'+bkC+'/sections/'+n+'.json').catch(()=>null),fetchJ(HB+'ben-'+bkC+'/sections/'+n+'.json').catch(()=>null)]);
+  if(!ar&&!bj)throw 0;const m={};
+  ar&&ar.hadiths.forEach(h=>m[h.hadithnumber]={a:h.text});bj&&bj.hadiths.forEach(h=>{(m[h.hadithnumber]=m[h.hadithnumber]||{}).b=h.text});
+  bkData=Object.keys(m).map(Number).sort((x,y)=>x-y).map(k=>({n:k,a:m[k].a,b:m[k].b}));bkPage=0;
+  const md=(bj||ar).metadata,t=(md&&md.section&&md.section[n])||'';
+  b.innerHTML='';const h=document.createElement('p');h.style.cssText='color:var(--gold2);font-weight:600';h.textContent='কিতাব '+bn(n)+(t?' — '+t:'')+' ('+bn(bkData.length)+'টি হাদিস)'+(bj?'':' • বাংলা অনুবাদ পাওয়া যায়নি');b.appendChild(h);
+  const l=document.createElement('div');l.id='bkList';b.appendChild(l);const mo=document.createElement('button');mo.id='bkMore';mo.className='primary';mo.textContent='আরও দেখুন';mo.onclick=showMore;b.appendChild(mo);showMore()}
+ catch(e){b.textContent='লোড করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করুন।'}}
+async function loadHadith(){const n=+$('bkNum').value,b=$('bkBox');if(!n)return;b.textContent='লোড হচ্ছে…';
+ try{const[a,bb]=await Promise.all([fetchJ(HB+'ara-'+bkC+'/'+n+'.json').catch(()=>null),fetchJ(HB+'ben-'+bkC+'/'+n+'.json').catch(()=>null)]);
+  const x={n,a:tx(a),b:tx(bb)};if(!x.a&&!x.b)throw 0;b.innerHTML='';b.appendChild(bkCard(x))}catch(e){b.textContent='হাদিস পাওয়া যায়নি।'}}
+function openBukhari(c){bkC=c||'bukhari';
+ $('modalTitle').textContent=BK[bkC][0];
+ $('modalBody').innerHTML='<label>কিতাব (অধ্যায়) নম্বর</label><select id="bkSel" onchange="loadBook(this.value)"><option value="">— বাছুন —</option>'+Array.from({length:BK[bkC][1]},(_,i)=>'<option value="'+(i+1)+'">কিতাব '+bn(i+1)+'</option>').join('')+'</select><label>অথবা হাদিস নম্বর</label><div style="display:flex;gap:8px;align-items:center"><input id="bkNum" type="number" min="1" placeholder="যেমন ১"><button class="primary" style="width:auto;padding:12px 18px;flex:none" onclick="loadHadith()">খুঁজুন</button></div><div id="bkBox" style="margin-top:8px"></div><small style="color:var(--muted)">ইন্টারনেট লাগে। বাংলা অনুবাদের সংস্করণ নিজে যাচাই করে নিন।</small>';
+ $('modal').classList.add('show');const l=L.get('rm_bk_'+bkC,0);if(l){$('bkSel').value=l;loadBook(l)}}
 tick();setInterval(tick,1000);
 if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
